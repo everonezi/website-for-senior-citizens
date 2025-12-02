@@ -1,0 +1,311 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f8fa;
+    color: #222;
+    margin: 0;
+    font-size: 1.2em;
+}
+
+header {
+    background: #e3f2fd;
+    padding: 10px 0;
+}
+
+.menu-principal ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-principal li {
+    margin: 0 15px;
+}
+
+.menu-principal a {
+    text-decoration: none;
+    color: #1565c0;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.menu-principal a:hover {
+    background: #bbdefb;
+}
+
+#aumentar-fonte {
+    margin-left: 20px;
+    font-size: 1.2em;
+    background: #1565c0;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 10px;
+}
+
+.boas-vindas {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.icone-celular {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 2em;
+    color: #1976d2;
+}
+
+.botao-destaque {
+    display: inline-block;
+    margin-top: 20px;
+    background: #43a047;
+    color: #fff;
+    font-size: 1.3em;
+    padding: 16px 32px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(67,160,71,0.1);
+    transition: background 0.2s;
+}
+
+.botao-destaque:hover {
+    background: #388e3c;
+}
+
+.secao-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    padding: 24px;
+    width: 220px;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: box-shadow 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 20px rgba(21,101,192,0.12);
+}
+
+.card img {
+    width: 48px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    font-size: 1.2em;
+    color: #1565c0;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 1em;
+    color: #444;
+}
+
+footer {
+    background: #e3f2fd;
+    text-align: center;
+    padding: 16px 0;
+    font-size: 1em;
+    color: #1565c0;
+    margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+    .secao-menu {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90%;
+    }
+}
+
+/* Como usar */
+.page-como-usar {
+    background: #f7f9fa;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+}
+.page-como-usar header,
+.page-como-usar footer {
+    background: #1976d2;
+    color: #fff;
+    padding: 16px 0;
+    text-align: center;
+}
+.page-como-usar main {
+    max-width: 800px;
+    margin: 32px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 32px 24px;
+}
+.page-como-usar h1,
+.page-como-usar h2 { color: #1976d2; }
+.page-como-usar h1 { font-size: 2.2em; margin-bottom: 16px; }
+.page-como-usar h2 { margin-top: 24px; font-size: 1.5em; }
+.page-como-usar ul,
+.page-como-usar ol { margin-left: 24px; }
+.page-como-usar .passos {
+    background: #e3f2fd;
+    border-left: 4px solid #1976d2;
+    padding: 16px;
+    margin: 16px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+.page-como-usar .icone-step { width: 56px; flex: 0 0 56px; display: block; }
+.page-como-usar .passos-conteudo { flex: 1 1 auto; }
+.page-como-usar .atencao,
+.page-como-usar .regra {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.page-como-usar .destaque {
+    background: #c8e6c9;
+    border-left: 4px solid #388e3c;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+.page-como-usar .icone { width: 64px; display: block; margin: 0 auto 16px auto; }
+.page-como-usar .botao-voltar {
+    display: inline-block;
+    margin-top: 24px;
+    background: #1976d2;
+    color: #fff;
+    padding: 10px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: background 0.2s;
+}
+.page-como-usar .botao-voltar:hover { background: #1565c0; }
+@media (max-width: 600px) {
+    .page-como-usar main { padding: 16px 8px; }
+    .page-como-usar h1 { font-size: 1.4em; }
+    .page-como-usar .passos { display: block; }
+    .page-como-usar .icone-step { display: block; margin: 0 auto 10px auto; }
+}
+
+/* Whatsapp e chamadas */
+.page-whatsapp-chamadas { background: #f7f9fa; }
+.page-whatsapp-chamadas header,
+.page-whatsapp-chamadas footer { background: #1976d2; color: #fff; padding: 16px 0; text-align: center; }
+.page-whatsapp-chamadas main { max-width: 800px; margin: 32px auto; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 32px 24px; }
+.page-whatsapp-chamadas h1, .page-whatsapp-chamadas h2 { color: #1976d2; }
+.page-whatsapp-chamadas h1 { font-size: 2.2em; margin-bottom: 16px; }
+.page-whatsapp-chamadas h2 { margin-top: 32px; font-size: 1.5em; }
+.page-whatsapp-chamadas ul, .page-whatsapp-chamadas ol { margin-left: 24px; }
+.page-whatsapp-chamadas .passos { background: #e3f2fd; border-left: 4px solid #1976d2; padding: 16px; margin: 16px 0; border-radius: 8px; display:flex; gap:12px; align-items:flex-start; }
+.page-whatsapp-chamadas .icone-step { width:56px; flex:0 0 56px; }
+.page-whatsapp-chamadas .passos-conteudo { flex:1 1 auto; }
+.page-whatsapp-chamadas .atencao, .page-whatsapp-chamadas .regra { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 12px 0; border-radius: 8px; font-weight: bold; }
+.page-whatsapp-chamadas .destaque { background: #c8e6c9; border-left: 4px solid #388e3c; padding: 12px; margin: 12px 0; border-radius: 8px; }
+.page-whatsapp-chamadas .icone { width:64px; display:block; margin:0 auto 16px auto; }
+.page-whatsapp-chamadas .botao-voltar { display:inline-block; margin-top:24px; background:#1976d2; color:#fff; padding:10px 24px; border-radius:6px; text-decoration:none; font-size:1.1em; transition: background 0.2s; }
+.page-whatsapp-chamadas .botao-voltar:hover { background: #1565c0; }
+@media (max-width:600px) {
+    .page-whatsapp-chamadas main { padding: 16px 8px; }
+    .page-whatsapp-chamadas h1 { font-size: 1.4em; }
+    .page-whatsapp-chamadas .passos { display:block; }
+    .page-whatsapp-chamadas .icone-step { display:block; margin:0 auto 10px auto; }
+}
+
+/* Internet e redes */
+.page-internet-redes { background: #f7f9fa; }
+.page-internet-redes header,
+.page-internet-redes footer { background: #1976d2; color: #fff; padding: 16px 0; text-align: center; }
+.page-internet-redes main { max-width: 800px; margin: 32px auto; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 32px 24px; }
+.page-internet-redes h1, .page-internet-redes h2 { color: #1976d2; }
+.page-internet-redes h1 { font-size: 2.2em; margin-bottom: 16px; }
+.page-internet-redes h2 { margin-top: 32px; font-size: 1.5em; }
+.page-internet-redes ul, .page-internet-redes ol { margin-left: 24px; }
+.page-internet-redes .passos { background: #e3f2fd; border-left: 4px solid #1976d2; padding: 16px; margin: 16px 0; border-radius: 8px; }
+.page-internet-redes .atencao, .page-internet-redes .regra { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 12px 0; border-radius: 8px; font-weight: bold; }
+.page-internet-redes .destaque { background: #c8e6c9; border-left: 4px solid #388e3c; padding: 12px; margin: 12px 0; border-radius: 8px; }
+.page-internet-redes .icone { width:64px; display:block; margin:0 auto 16px auto; }
+.page-internet-redes .botao-voltar { display:inline-block; margin-top:24px; background:#1976d2; color:#fff; padding:10px 24px; border-radius:6px; text-decoration:none; font-size:1.1em; transition: background 0.2s; }
+.page-internet-redes .botao-voltar:hover { background: #1565c0; }
+@media (max-width:600px) {
+    .page-internet-redes main { padding: 16px 8px; }
+    .page-internet-redes h1 { font-size: 1.4em; }
+}
+
+/* Dicas de segurança */
+.page-dicas-seguranca { background: #f7f9fa; }
+.page-dicas-seguranca header, .page-dicas-seguranca footer { background: #1976d2; color: #fff; padding: 16px 0; text-align: center; }
+.page-dicas-seguranca main { max-width: 800px; margin: 32px auto; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 32px 24px; }
+.page-dicas-seguranca h1, .page-dicas-seguranca h2 { color: #1976d2; }
+.page-dicas-seguranca h1 { font-size: 2.2em; margin-bottom: 16px; }
+.page-dicas-seguranca h2 { margin-top: 32px; font-size: 1.5em; }
+.page-dicas-seguranca ul, .page-dicas-seguranca ol { margin-left: 24px; }
+.page-dicas-seguranca .passos { background: #e3f2fd; border-left: 4px solid #1976d2; padding: 16px; margin: 16px 0; border-radius: 8px; display:flex; gap:12px; align-items:flex-start; }
+.page-dicas-seguranca .icone-step { width:56px; flex:0 0 56px; }
+.page-dicas-seguranca .passos-conteudo { flex:1 1 auto; }
+.page-dicas-seguranca .atencao, .page-dicas-seguranca .regra { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 12px 0; border-radius: 8px; font-weight: bold; }
+.page-dicas-seguranca .destaque { background: #c8e6c9; border-left: 4px solid #388e3c; padding: 12px; margin: 12px 0; border-radius: 8px; }
+.page-dicas-seguranca .icone { width:64px; display:block; margin:0 auto 16px auto; }
+.page-dicas-seguranca .botao-voltar { display:inline-block; margin-top:24px; background:#1976d2; color:#fff; padding:10px 24px; border-radius:6px; text-decoration:none; font-size:1.1em; transition: background 0.2s; }
+.page-dicas-seguranca .botao-voltar:hover { background: #1565c0; }
+@media (max-width:600px) {
+    .page-dicas-seguranca main { padding: 16px 8px; }
+    .page-dicas-seguranca h1 { font-size: 1.4em; }
+    .page-dicas-seguranca .passos { display:block; }
+    .page-dicas-seguranca .icone-step { display:block; margin:0 auto 10px auto; }
+}
+
+/* Fale conosco */
+.page-fale-conosco { background: #f7f9fa; }
+.page-fale-conosco header, .page-fale-conosco footer { background: #1976d2; color: #fff; padding: 16px 0; text-align: center; }
+.page-fale-conosco main { max-width: 800px; margin: 32px auto; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 32px 24px; }
+.page-fale-conosco h1, .page-fale-conosco h2 { color: #1976d2; }
+.page-fale-conosco h1 { font-size: 2.2em; margin-bottom: 16px; }
+.page-fale-conosco h2 { margin-top: 32px; font-size: 1.5em; }
+.page-fale-conosco ul, .page-fale-conosco ol { margin-left: 24px; }
+.page-fale-conosco .passos { background: #e3f2fd; border-left: 4px solid #1976d2; padding: 16px; margin: 16px 0; border-radius: 8px; display:flex; gap:12px; align-items:flex-start; }
+.page-fale-conosco .icone-step { width:56px; flex:0 0 56px; }
+.page-fale-conosco .passos-conteudo { flex:1 1 auto; }
+.page-fale-conosco .contato-form { display:flex; flex-direction:column; gap:12px; margin-top:12px; }
+.page-fale-conosco input, .page-fale-conosco textarea { padding:10px; border-radius:8px; border:1px solid #ddd; font-size:1em; }
+.page-fale-conosco .botao-destaque { align-self:flex-start; }
+.page-fale-conosco .destaque { background:#c8e6c9; border-left:4px solid #388e3c; padding:12px; margin:12px 0; border-radius:8px; }
+@media (max-width:600px) {
+    .page-fale-conosco main { padding:16px 8px; }
+    .page-fale-conosco .passos { display:block; }
+    .page-fale-conosco .icone-step { display:block; margin:0 auto 10px auto; }
+    .page-fale-conosco .contato-form { gap:8px; }
+}
